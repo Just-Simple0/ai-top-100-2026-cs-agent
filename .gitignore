@@ -1,0 +1,5 @@
+.env
+*.log
+*.jsonl
+knowledge/
+node_modules/
